@@ -27,7 +27,7 @@ document.addEventListener("keydown", function(e) {
     }
 });
 
-// Stäng när man klickar utanför popupen
+// Stäng när man klickar utanför popupen!
 document.getElementById("popupOverlay").addEventListener("click", function(e) {
     if (e.target === this) {
         closePopup();
