@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jason.js" defer></script>
+</head>
+
+<body id="bodyID">
+  <header id="header">
+    <h1>Välkommen till Lab 1</h1>
+  </header>
+
+  <h1>Skriv in ditt namn</h1>
+  <input type="text" id="inputID" placeholder="Skriv ditt namn här">
+  <button id="clickID">Submit</button>
+
+<div class="popup-overlay" id="popupOverlay">
+  <div class="popup" id="customPopup">
+    <div class="emoji">:)</div>
+    <h2>Fantastiskt!</h2>
+    <p>Hej <span class="name" id="userName"></span>!</p>
+    <p>Välkommen tillbaka!</p>
+    <button class="popup-button" onclick="closePopup()">OK</button>
+  </div>
+</div>
+</body>
+
+</html>

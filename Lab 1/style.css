@@ -1,0 +1,131 @@
+
+#header {
+    background-color: lightblue;
+    padding: 10px;
+    color: black;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    position: relative;
+    left: 0;
+    right: 0;
+}
+
+
+#bodyID {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, sans-serif;
+}
+
+#clickID {
+    background-color: lightblue;
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 10px 32px;
+    text-align: center;
+    display: inline-block;
+    justify-content: center;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    display: block; margin: auto;
+}
+
+#inputID {
+    padding: 10px;
+    border: 2px solid lightblue;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 200px;
+    box-sizing: border-box;
+    text-align: center;
+    display: block; margin: 10px auto;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+/* Snygg popup styling */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.popup-overlay.show {
+    opacity: 1;
+}
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -60%);
+    background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    min-width: 350px;
+    z-index: 1001;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.popup-overlay.show .popup {
+    transform: translate(-50%, -50%);
+}
+
+.popup .emoji {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.popup h2 {
+    color: white;
+    margin: 0 0 15px 0;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.popup .name {
+    color: #00bcd4;
+    font-weight: bold;
+}
+
+.popup p {
+    color: white;
+    font-size: 16px;
+    margin: 10px 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.popup-button {
+    background: #00bcd4;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.popup-button:hover {
+    background: #00acc1;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
